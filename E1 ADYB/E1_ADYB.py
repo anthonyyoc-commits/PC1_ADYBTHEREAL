@@ -1,0 +1,5 @@
+print ("Anthony")
+print ('David')
+print ('yoc')
+print ('boch')
+print ('5to compu b')
